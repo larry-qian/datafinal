@@ -1,0 +1,9 @@
+
+Hi Larry, nice work on the project update! I liked how clearly you motivated the problem with the NEWS literature, and your composite endpoint (ICU transfer or death within 48 hours) is well defined. Restricting labs to the first 12 hours is also a smart way to avoid leakage.
+
+Two suggestions: the intro mentions “vitals,” but your methods and results use serum labs, so it might help to make the framing consistent. Also, the results text says deteriorated patients had elevated creatinine and BUN, but Table 1 and Figure 2 show nearly identical medians (creatinine is even slightly lower), and extreme outliers appear in both groups. Using more cautious wording here may better reflect the preliminary results while still supporting your argument for multivariable modeling.
+
+Looking forward to your modeling results!
+
+
+Really nice work! I appreciated how clearly you explained why early recognition of deterioration on general wards matters. The NEWS and Churpek studies provided helpful context, and excluding direct ICU admissions made the target population clear. I also liked how the boxplots showed the spread and overlap of the laboratory values across groups. One detail I wanted to understand better was how the 12-hour feature window fits with the 48-hour outcome window. If a patient deteriorates before hour 12, some laboratory results in that window could come after the event. If prediction is intended to occur at hour 12, it would help to clarify whether patients must still be on the ward without prior deterioration, with outcomes assessed from hour 12 through hour 48.
